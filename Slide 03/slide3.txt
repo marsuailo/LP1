@@ -1,0 +1,78 @@
+1.A) O que é um tipo de dados? Os dados armazenam informações, especificando a tipagem de um valor (Exemplos: números, textos ou booleanos). Assim, os elementos são armazenados na memória do computador. 
+
+B) Para que servem os tipos? Os tipos têm diversas funcionalidades como: definir o dado que se quer guardar, ter um entendimento melhor do código, ajudam a armazenar uma quantidade correta de memória para cada dado e otimizar tempo.
+
+
+2.A) Quando compilar o programa vai dar erro, pois o tipo dos números são diferentes. Dessa forma, o programa está subtraindo um inteiro com caracteres.
+
+B)Os tipos dos operandos da operação de subtração(100-"10") são int(100) e string("10").
+
+C) error: invalid operands to binary - (have 'int' and 'char *')
+     printf("Soma = %d\n", 100-"10");
+                              ^
+O compilador está invalidando a operação de subtração, porquê requer que ambos os operandos sejam tipos numéricos.
+
+3.A) 
+#include <stdio.h>
+
+void main(void) {
+    int temps[50];
+    int soma = 0;
+    float media;
+    int valor, n;
+    int maior = 0;
+
+    for (n = 0; n < 50; n++) {
+        printf("Escreva a temperatura entre -100 e 100: ");
+        scanf("%d", &valor);
+
+        if (valor < -100 || valor > 100) {
+            printf("Valor inválido! Digite novamente.\n");
+            n--; 
+        } else {
+            temps[n] = valor;
+            soma = soma + temps[n];
+        }
+    }
+
+    media = soma / 50.0; 
+
+    printf("Media = %.2f", media);
+    printf("Valores acima da media:\n");
+
+    for (n = 0; n < 50; n++) {
+        if (temps[n] > media) {
+            maior++;
+        }
+    }
+    printf("Quantidade de temeperaturas maior que a media: %d", maior);
+}
+
+4.A) A tipagem estática são deifnidos durante o código e não mudam de tipo. Enquanto as dinâmicas são flexíveis e não precisa declarar o tipo.
+
+B)Lingaugens que usam tipagem estática:Java, C++ e C
+Linguagens que usam tipagem dinâmica: Python, JavaScript e Ruby.
+
+C)Porquê a tipagem estática o compilador define o tipo do dado antes da execução, tornando otimizado a verifição
+
+C:
+int soma; - Tipo declarado como inteiro
+int numero1 = 10;
+int numero2 = 5;  
+int soma = numero1 + numero2; - compilador sabe que são inteiros
+
+Python:
+numero1 = 10 - O tipo 'int' é atribuído
+numero2 = 5
+soma = numero1 + numero2 - compilador verifica o tipo de execução
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,3 @@
+1.Qual é a diferença entre struct e union. Dê exemplos de uso que identifiquem a necessidade dos dois construtores de tipos. 
+
+A struct todos os campos podem ser usados (Ex: ficha de personagem), enquanto a union apenas um campo por vez será utilizado (Ex: fazer o cadastro no AVA UERJ e entrar com o CPF ou a matrícula).  

@@ -1,0 +1,3 @@
+3. O que é união discriminada e por que ela é necessária?
+
+A união discriminador indica o tipo de dado está sendo usado na union. É necessario porque deixa o código mais claro.

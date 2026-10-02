@@ -1,0 +1,15 @@
+4.a) Explique com suas próprias palavras as diferentes abordagens dos exercícios 2 e 3. 
+
+no exercício 2 o compilador cria uma "struct preenchida", precisando criar uma nova todas as vezes. no exercício 3 o compilador mexe nos valores da struct já existente, assim, não precisando copiar a struct. 
+
+
+b)  Qual abordagem você prefere usar e por quê? 
+
+Por não ter um conhecimento consolidado da linguagem eu prefiro a do exercício 2, por ser mais intuitiva e simples. 
+
+
+c) Na sua opinião quais são as diferenças de uso de memória e velocidade nas duas abordagens? 
+
+Na minha opinião o exercício 3 usa menos memória e uma maior velocidade. Pois ele não precisa recriar a struct toda vez e só altera a struct que já existe. 
+
+ 
