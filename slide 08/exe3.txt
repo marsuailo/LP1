@@ -1,0 +1,8 @@
+3. Considerando o terminador \0, que cuidados são necessários ao lidar com strings e arquivos em C
+a)ao escrever uma string para um arquivo?
+
+O '\0'serve apenas dentro da memória do programa. Não precisando escrever dentro do arquivo.
+
+b) ao ler uma string de um arquivo?
+
+Quando você lê o arquivo de volta, os caracteres vêm sem o '\0', deve adicioná-lo manualmente ao final da string para não ler lixo da memória.
